@@ -1,0 +1,13 @@
+# Claude Code Local Cache
+debug/
+file-history/
+projects/
+shell-snapshots/
+changes.log
+history.jsonl
+session-env
+stats-cache.json
+telemetry/
+*.log
+.DS_Store
+node_modules/
